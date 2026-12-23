@@ -1,0 +1,211 @@
+{
+  "@@locale": "ms",
+  "pickDateTime": "Pilih tarikh dan masa",
+  "errCustomExpiryRequired": "Sila pilih tarikh dan masa untuk tempoh tamat tersuai.",
+  "errCustomExpiryPast": "Masa tamat mestilah sekurang-kurangnya 10 minit dari sekarang.",
+  "shareFood": "Kongsi Makanan",
+  "editPost": "Edit Siaran",
+  "addPhoto": "Tambah gambar",
+  "labelCategory": "Kategori",
+  "labelPrice": "Harga (RM)",
+  "priceHint": "cth. 3.50",
+  "labelTitle": "Tajuk",
+  "titleHint": "cth. Sisa piza daripada acara",
+  "labelLocation": "Lokasi",
+  "locationHint": "cth. Berhampiran Dewan Kuliah, Blok A",
+  "labelExpiry": "Tamat dalam",
+  "opt2Hours": "2 jam",
+  "opt4Hours": "4 jam",
+  "optEndOfToday": "Hujung hari ini",
+  "optCustom": "Tersuai",
+  "postButton": "Siarkan",
+  "saveChanges": "Simpan Perubahan",
+  "labelStatus": "Status",
+  "errTitleLocation": "Sila isi tajuk dan lokasi.",
+  "errPriceRequired": "Sila masukkan harga lebih daripada 0 untuk makanan diskaun.",
+  "errImageUpload": "Muat naik gambar gagal. Cuba lagi.",
+  "menuEdit": "Edit",
+  "menuDelete": "Padam",
+  "menuReport": "Laporkan",
+  "reportTitle": "Mengapa anda melaporkan siaran ini?",
+  "reasonSpam": "Spam atau siaran palsu",
+  "reasonWrongInfo": "Maklumat salah",
+  "reasonInappropriate": "Kandungan tidak sesuai",
+  "reasonFinished": "Makanan sudah habis",
+  "reportThanks": "Terima kasih, laporan anda telah dihantar kepada admin.",
+  "errReportOwn": "Anda tidak boleh melaporkan siaran sendiri.",
+  "errAlreadyReported": "Anda sudah melaporkan siaran ini.",
+  "errReportFailed": "Laporan tidak dapat dihantar. Sila cuba lagi.",
+  "errLoginFirst": "Sila log masuk dahulu.",
+  "expiresAt": "Tamat: {time}",
+  "@expiresAt": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "unknownUser": "Pengguna tidak dikenali",
+  "noRatingsYet": "Belum ada penilaian",
+  "profileTitle": "Profil",
+  "myProfile": "Profil Saya",
+  "myPosts": "Siaran Saya",
+  "noPostsYet": "Anda belum menyiarkan apa-apa.",
+  "viewPublicProfile": "Lihat profil awam saya",
+  "rateUser": "Nilai pengguna ini",
+  "editMyRating": "Edit penilaian saya",
+  "ratingSummary": "{average} daripada 5  •  {count} penilaian",
+  "@ratingSummary": {
+    "placeholders": {
+      "average": { "type": "String" },
+      "count": { "type": "int" }
+    }
+  },
+  "reviewsTitle": "Ulasan ({count})",
+  "@reviewsTitle": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "noReviewsYet": "Belum ada ulasan.",
+  "activePostsTitle": "Siaran aktif ({count})",
+  "@activePostsTitle": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "noActivePosts": "Tiada siaran aktif buat masa ini.",
+  "profileUnavailable": "Profil ini tidak tersedia.",
+  "rateSheetSubtitle": "Penilaian anda membantu orang lain mempercayai mereka yang berkongsi makanan.",
+  "tapStarFirst": "Sila tekan satu bintang dahulu.",
+  "commentHint": "Tambah komen (pilihan)",
+  "saveRating": "Simpan penilaian",
+  "removeMyRating": "Padam penilaian saya",
+  "ratingSaved": "Terima kasih! Penilaian anda telah disimpan.",
+  "ratingRemoved": "Penilaian anda telah dipadam.",
+  "errRatingSelf": "Anda tidak boleh menilai diri sendiri.",
+  "errChooseStars": "Sila pilih 1 hingga 5 bintang.",
+  "errRatingFailed": "Penilaian tidak dapat disimpan. Sila cuba lagi.",
+  "errRatingRemoveFailed": "Penilaian tidak dapat dipadam. Sila cuba lagi.",
+    "navHome": "Utama",
+  "navAdd": "Tambah",
+  "navProfile": "Profil",
+  "greeting": "Hai 👋",
+  "greetingNamed": "Hai, {name} 👋",
+  "@greetingNamed": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "homeSubtitle": "Apa yang ada hari ini?",
+  "searchHint": "Cari makanan atau lokasi",
+  "seeAll": "Semua >",
+  "filterAll": "Semua",
+  "catFree": "Makanan Percuma",
+  "catDiscount": "Makanan Diskaun",
+  "statusAvailable": "Tersedia",
+  "statusLimited": "Terhad",
+  "statusFinished": "Habis",
+  "free": "Percuma",
+  "discount": "Diskaun",
+  "expired": "Tamat tempoh",
+  "expiresInDays": "Tamat dalam {days} hari",
+  "@expiresInDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "expiresInHoursMinutes": "Tamat dalam {hours}j {minutes}m",
+  "@expiresInHoursMinutes": {
+    "placeholders": {
+      "hours": { "type": "int" },
+      "minutes": { "type": "int" }
+    }
+  },
+  "expiresInMinutes": "Tamat dalam {minutes}m",
+  "@expiresInMinutes": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "noFoodYet": "Belum ada makanan disiarkan.\nJadilah yang pertama berkongsi!",
+  "noCategoryNow": "Tiada {category} buat masa ini.\nSemak semula nanti!",
+  "@noCategoryNow": {
+    "placeholders": {
+      "category": { "type": "String" }
+    }
+  },
+  "noResultsFor": "Tiada hasil untuk \"{query}\".",
+  "@noResultsFor": {
+    "placeholders": {
+      "query": { "type": "String" }
+    }
+  },
+  "noCategorySection": "Tiada {category} buat masa ini.",
+  "@noCategorySection": {
+    "placeholders": {
+      "category": { "type": "String" }
+    }
+  },
+    "verifyEmailTitle": "Sahkan e-mel anda",
+  "verifyEmailSentTo": "Kami telah menghantar pautan pengesahan ke",
+  "verifyEmailInstructions": "Buka pautan itu, kemudian kembali ke sini dan tekan butang di bawah. Semak folder Spam jika anda tidak menjumpainya.",
+  "iVerified": "Saya telah mengesahkan e-mel saya",
+  "resendEmail": "Hantar semula e-mel",
+  "resendEmailIn": "Hantar semula e-mel ({seconds}s)",
+  "@resendEmailIn": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "notVerifiedYet": "E-mel anda belum disahkan. Buka pautan dalam e-mel, kemudian cuba lagi.",
+  "verificationEmailSent": "E-mel dihantar. Semak peti masuk dan folder Spam anda.",
+  "logOut": "Log keluar",
+  "errUsernameTaken": "Nama pengguna ini sudah digunakan.",
+  "errRegisterFailed": "Akaun tidak dapat dicipta. Sila cuba nama pengguna lain.",
+  "errEmailInUse": "E-mel ini sudah didaftarkan.",
+  "errInvalidEmail": "Sila masukkan alamat e-mel yang sah.",
+  "errWeakPassword": "Kata laluan mestilah sekurang-kurangnya 6 aksara.",
+  "errInvalidLogin": "E-mel atau kata laluan tidak betul.",
+  "errNetwork": "Tiada sambungan internet. Sila semak dan cuba lagi.",
+  "errTooManyRequests": "Terlalu banyak percubaan. Sila tunggu sebentar dan cuba lagi.",
+  "errSendFailed": "E-mel tidak dapat dihantar. Sila cuba lagi.",
+  "errAuthFailed": "Pengesahan gagal. Sila cuba lagi.",
+  "errUnknown": "Sesuatu telah berlaku. Sila cuba lagi.",
+  "appName": "FoodShare",
+  "tagline": "Kurangkan pembaziran, kongsi makanan",
+  "email": "E-mel",
+  "password": "Kata laluan",
+  "confirmPassword": "Sahkan kata laluan",
+  "fullName": "Nama penuh",
+  "username": "Nama pengguna",
+  "usernameHelper": "Dipaparkan pada profil anda. Huruf, nombor, _",
+  "phoneNumber": "Nombor telefon",
+  "phoneHelper": "Peribadi. Tidak dipaparkan kepada pengguna lain.",
+  "logIn": "Log Masuk",
+  "register": "Daftar",
+  "forgotPassword": "Lupa kata laluan?",
+  "noAccountRegister": "Belum ada akaun? Daftar",
+  "haveAccountLogIn": "Sudah ada akaun? Log Masuk",
+  "createAccount": "Cipta Akaun",
+  "joinCommunity": "Sertai komuniti FoodShare",
+  "language": "Bahasa",
+  "english": "English",
+  "bahasaMalaysia": "Bahasa Malaysia",
+  "enterEmailFirst": "Masukkan e-mel anda dahulu, kemudian tekan 'Lupa kata laluan?'.",
+    "resetLinkSent": "Pautan tetapan semula kata laluan telah dihantar ke {email}",
+  "@resetLinkSent": {
+    "placeholders": {
+      "email": { "type": "String" }
+    }
+  },
+  "fillAllFields": "Sila isi semua ruangan.",
+  "usernameInvalid": "Nama pengguna mesti 3-20 aksara: huruf, nombor atau _ sahaja.",
+  "phoneInvalid": "Masukkan nombor telefon yang sah, contohnya 0123456789.",
+  "passwordTooShort": "Kata laluan mestilah sekurang-kurangnya 6 aksara.",
+  "passwordsDontMatch": "Kata laluan tidak sepadan.",
+    "registerSuccess": "Akaun dicipta! Kami telah menghantar pautan pengesahan ke {email}. Sahkan e-mel anda (semak juga folder Spam), kemudian log masuk.",
+  "@registerSuccess": {
+    "placeholders": {
+      "email": { "type": "String" }
+    }
+  }
+}

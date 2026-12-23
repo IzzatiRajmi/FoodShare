@@ -1,0 +1,211 @@
+{
+  "@@locale": "en",
+  "pickDateTime": "Pick date and time",
+  "errCustomExpiryRequired": "Please choose the date and time for the custom expiry.",
+  "errCustomExpiryPast": "The expiry time must be at least 10 minutes from now.",
+  "shareFood": "Share Food",
+  "editPost": "Edit Post",
+  "addPhoto": "Add a photo",
+  "labelCategory": "Category",
+  "labelPrice": "Price (RM)",
+  "priceHint": "e.g. 3.50",
+  "labelTitle": "Title",
+  "titleHint": "e.g. Leftover pizza from event",
+  "labelLocation": "Location",
+  "locationHint": "e.g. Near Dewan Kuliah, Block A",
+  "labelExpiry": "Expires in",
+  "opt2Hours": "2 hours",
+  "opt4Hours": "4 hours",
+  "optEndOfToday": "End of today",
+  "optCustom": "Custom",
+  "postButton": "Post",
+  "saveChanges": "Save Changes",
+  "labelStatus": "Status",
+  "errTitleLocation": "Please fill in the title and location.",
+  "errPriceRequired": "Please enter a price greater than 0 for discount food.",
+  "errImageUpload": "Image upload failed. Try again.",
+  "menuEdit": "Edit",
+  "menuDelete": "Delete",
+  "menuReport": "Report",
+  "reportTitle": "Why are you reporting this post?",
+  "reasonSpam": "Spam or fake post",
+  "reasonWrongInfo": "Wrong information",
+  "reasonInappropriate": "Inappropriate content",
+  "reasonFinished": "Food already finished",
+  "reportThanks": "Thanks, your report was sent to the admin.",
+  "errReportOwn": "You can't report your own post.",
+  "errAlreadyReported": "You already reported this post.",
+  "errReportFailed": "Could not send the report. Please try again.",
+  "errLoginFirst": "Please log in first.",
+  "expiresAt": "Expires: {time}",
+  "@expiresAt": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "unknownUser": "Unknown user",
+  "noRatingsYet": "No ratings yet",
+  "profileTitle": "Profile",
+  "myProfile": "My Profile",
+  "myPosts": "My Posts",
+  "noPostsYet": "You haven't posted anything yet.",
+  "viewPublicProfile": "View my public profile",
+  "rateUser": "Rate this user",
+  "editMyRating": "Edit my rating",
+  "ratingSummary": "{average} out of 5  •  {count} rating(s)",
+  "@ratingSummary": {
+    "placeholders": {
+      "average": { "type": "String" },
+      "count": { "type": "int" }
+    }
+  },
+  "reviewsTitle": "Reviews ({count})",
+  "@reviewsTitle": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "noReviewsYet": "No reviews yet.",
+  "activePostsTitle": "Active posts ({count})",
+  "@activePostsTitle": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "noActivePosts": "No active posts right now.",
+  "profileUnavailable": "This profile isn't available.",
+  "rateSheetSubtitle": "Your rating helps others trust people who share food.",
+  "tapStarFirst": "Please tap a star first.",
+  "commentHint": "Add a comment (optional)",
+  "saveRating": "Save rating",
+  "removeMyRating": "Remove my rating",
+  "ratingSaved": "Thanks! Your rating was saved.",
+  "ratingRemoved": "Your rating was removed.",
+  "errRatingSelf": "You can't rate yourself.",
+  "errChooseStars": "Please choose 1 to 5 stars.",
+  "errRatingFailed": "Could not save your rating. Please try again.",
+  "errRatingRemoveFailed": "Could not remove your rating. Please try again.",
+    "navHome": "Home",
+  "navAdd": "Add",
+  "navProfile": "Profile",
+  "greeting": "Hi 👋",
+  "greetingNamed": "Hi, {name} 👋",
+  "@greetingNamed": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "homeSubtitle": "What's available today?",
+  "searchHint": "Search food or location",
+  "seeAll": "All >",
+  "filterAll": "All",
+  "catFree": "Free Food",
+  "catDiscount": "Discount Food",
+  "statusAvailable": "Available",
+  "statusLimited": "Limited",
+  "statusFinished": "Finished",
+  "free": "Free",
+  "discount": "Discount",
+  "expired": "Expired",
+  "expiresInDays": "Expires in {days}d",
+  "@expiresInDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "expiresInHoursMinutes": "Expires in {hours}h {minutes}m",
+  "@expiresInHoursMinutes": {
+    "placeholders": {
+      "hours": { "type": "int" },
+      "minutes": { "type": "int" }
+    }
+  },
+  "expiresInMinutes": "Expires in {minutes}m",
+  "@expiresInMinutes": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "noFoodYet": "No food posted yet.\nBe the first to share!",
+  "noCategoryNow": "No {category} right now.\nCheck back soon!",
+  "@noCategoryNow": {
+    "placeholders": {
+      "category": { "type": "String" }
+    }
+  },
+  "noResultsFor": "No results for \"{query}\".",
+  "@noResultsFor": {
+    "placeholders": {
+      "query": { "type": "String" }
+    }
+  },
+  "noCategorySection": "No {category} right now.",
+  "@noCategorySection": {
+    "placeholders": {
+      "category": { "type": "String" }
+    }
+  },
+    "verifyEmailTitle": "Verify your email",
+  "verifyEmailSentTo": "We sent a verification link to",
+  "verifyEmailInstructions": "Open the link, then come back here and tap the button below. Check your Spam folder if you cannot find it.",
+  "iVerified": "I've verified my email",
+  "resendEmail": "Resend email",
+  "resendEmailIn": "Resend email ({seconds}s)",
+  "@resendEmailIn": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "notVerifiedYet": "Your email is not verified yet. Open the link in the email, then try again.",
+  "verificationEmailSent": "Email sent. Check your inbox and your Spam folder.",
+  "logOut": "Log out",
+  "errUsernameTaken": "This username is already taken.",
+  "errRegisterFailed": "Could not create the account. Please try another username.",
+  "errEmailInUse": "This email is already registered.",
+  "errInvalidEmail": "Please enter a valid email address.",
+  "errWeakPassword": "Password should be at least 6 characters.",
+  "errInvalidLogin": "Incorrect email or password.",
+  "errNetwork": "No internet connection. Please check and try again.",
+  "errTooManyRequests": "Too many attempts. Please wait a moment and try again.",
+  "errSendFailed": "Could not send the email. Please try again.",
+  "errAuthFailed": "Authentication failed. Please try again.",
+  "errUnknown": "Something went wrong. Please try again.",
+  "appName": "FoodShare",
+  "tagline": "Reduce waste, share meals",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "fullName": "Full Name",
+  "username": "Username",
+  "usernameHelper": "Shown on your profile. Letters, numbers, _",
+  "phoneNumber": "Phone number",
+  "phoneHelper": "Private. Not shown to other users.",
+  "logIn": "Log In",
+  "register": "Register",
+  "forgotPassword": "Forgot Password?",
+  "noAccountRegister": "Don't have an account? Register",
+  "haveAccountLogIn": "Already have an account? Log In",
+  "createAccount": "Create Account",
+  "joinCommunity": "Join the FoodShare community",
+  "language": "Language",
+  "english": "English",
+  "bahasaMalaysia": "Bahasa Malaysia",
+  "enterEmailFirst": "Enter your email first, then tap 'Forgot Password'.",
+  "resetLinkSent": "Password reset link sent to {email}",
+  "@resetLinkSent": {
+    "placeholders": {
+      "email": { "type": "String" }
+    }
+  },
+  "fillAllFields": "Please fill in all the fields.",
+  "usernameInvalid": "Username must be 3-20 characters: letters, numbers or _ only.",
+  "phoneInvalid": "Enter a valid phone number, for example 0123456789.",
+  "passwordTooShort": "Password must be at least 6 characters.",
+  "passwordsDontMatch": "Passwords don't match.",
+  "registerSuccess": "Account created! We sent a verification link to {email}. Verify it (check Spam too), then log in.",
+  "@registerSuccess": {
+    "placeholders": {
+      "email": { "type": "String" }
+    }
+  }
+}
