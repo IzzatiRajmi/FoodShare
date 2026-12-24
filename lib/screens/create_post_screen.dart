@@ -6,6 +6,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import '../l10n/app_localizations.dart';
 import '../l10n/l10n_helpers.dart';
 import '../services/cloudinary_service.dart';
+import '../services/notification_service.dart';
 
 class CreatePostScreen extends StatefulWidget {
   const CreatePostScreen({super.key});
@@ -163,7 +164,7 @@ class _CreatePostScreenState extends State<CreatePostScreen> {
         imageUrl = uploadedUrl;
       }
 
-      await FirebaseFirestore.instance.collection('posts').add({
+      final ref = await FirebaseFirestore.instance.collection('posts').add({
         'title': _titleController.text.trim(),
         'category': _category,
         'status': 'Available',
@@ -176,6 +177,8 @@ class _CreatePostScreenState extends State<CreatePostScreen> {
         'price': price,
         'isHidden': false,
       });
+
+    NotificationService.announcePost(ref.id);
 
       if (mounted) {
         Navigator.pop(context);
