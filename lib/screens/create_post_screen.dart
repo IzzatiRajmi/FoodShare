@@ -1,9 +1,11 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
+import 'package:geolocator/geolocator.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import '../l10n/app_localizations.dart';
+import '../models/campus_location.dart';
 import '../l10n/l10n_helpers.dart';
 import '../services/cloudinary_service.dart';
 import '../services/notification_service.dart';
@@ -21,6 +23,10 @@ class _CreatePostScreenState extends State<CreatePostScreen> {
   final TextEditingController _priceController = TextEditingController();
 
   String _category = 'Free Food';
+  CampusLocation _selectedLocation = otherLocation;
+  double? _gpsLat;
+  double? _gpsLng;
+  bool _gettingLocation = false;
   String _expiryOption = '2 hours';
   File? _imageFile;
   DateTime? _customExpiry;
@@ -105,11 +111,72 @@ class _CreatePostScreenState extends State<CreatePostScreen> {
     }
   }
 
+  // A preset place with coordinates wins; otherwise use the GPS pin if taken.
+  double? get _pinLat =>
+      _selectedLocation.hasCoordinates ? _selectedLocation.lat : _gpsLat;
+  double? get _pinLng =>
+      _selectedLocation.hasCoordinates ? _selectedLocation.lng : _gpsLng;
+
+  void _showLocationMessage(String message) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(message)),
+    );
+  }
+
+  Future<void> _useCurrentLocation() async {
+    final t = AppLocalizations.of(context)!;
+    setState(() => _gettingLocation = true);
+
+    try {
+      final serviceOn = await Geolocator.isLocationServiceEnabled();
+      if (!serviceOn) {
+        _showLocationMessage(t.errLocationOff);
+        return;
+      }
+
+      var permission = await Geolocator.checkPermission();
+      if (permission == LocationPermission.denied) {
+        permission = await Geolocator.requestPermission();
+      }
+      if (permission == LocationPermission.denied ||
+          permission == LocationPermission.deniedForever) {
+        _showLocationMessage(t.errLocationDenied);
+        return;
+      }
+
+      final position = await Geolocator.getCurrentPosition(
+        locationSettings: const LocationSettings(
+          accuracy: LocationAccuracy.high,
+          timeLimit: Duration(seconds: 15),
+        ),
+      );
+
+      if (!mounted) return;
+      setState(() {
+        _gpsLat = position.latitude;
+        _gpsLng = position.longitude;
+      });
+    } catch (e) {
+      _showLocationMessage(t.errLocationFailed);
+    } finally {
+      if (mounted) setState(() => _gettingLocation = false);
+    }
+  }
+
+  String _buildLocationText() {
+    final note = _locationController.text.trim();
+    if (_selectedLocation == otherLocation) return note;
+    if (note.isEmpty) return _selectedLocation.name;
+    return '${_selectedLocation.name} - $note';
+  }
+
   Future<void> _handleSubmit() async {
     final t = AppLocalizations.of(context)!;
 
     if (_titleController.text.trim().isEmpty ||
-        _locationController.text.trim().isEmpty) {
+        (_selectedLocation == otherLocation &&
+            _locationController.text.trim().isEmpty)) {
       setState(() {
         _errorMessage = t.errTitleLocation;
       });
@@ -168,7 +235,9 @@ class _CreatePostScreenState extends State<CreatePostScreen> {
         'title': _titleController.text.trim(),
         'category': _category,
         'status': 'Available',
-        'location': _locationController.text.trim(),
+        'location': _buildLocationText(),
+        if (_pinLat != null && _pinLng != null) 'latitude': _pinLat!,
+        if (_pinLat != null && _pinLng != null) 'longitude': _pinLng!,
         'imageUrl': imageUrl,
         'postedBy': FirebaseAuth.instance.currentUser?.uid ?? '',
         'expiryTime': _calculateExpiry(),
@@ -301,13 +370,43 @@ class _CreatePostScreenState extends State<CreatePostScreen> {
             ),
             SizedBox(height: 20),
 
-            Text(t.labelLocation,
+            Text(t.pickupLocation,
                 style: TextStyle(fontWeight: FontWeight.bold)),
             SizedBox(height: 8),
+            DropdownButtonFormField<CampusLocation>(
+              value: _selectedLocation,
+              isExpanded: true,
+              decoration: InputDecoration(
+                filled: true,
+                fillColor: Colors.white,
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(12),
+                  borderSide: BorderSide.none,
+                ),
+              ),
+              items: [
+                ...campusLocations.map(
+                  (place) => DropdownMenuItem<CampusLocation>(
+                    value: place,
+                    child: Text(place.name),
+                  ),
+                ),
+                DropdownMenuItem<CampusLocation>(
+                  value: otherLocation,
+                  child: Text(t.locationOther),
+                ),
+              ],
+              onChanged: (place) {
+                if (place != null) setState(() => _selectedLocation = place);
+              },
+            ),
+            SizedBox(height: 10),
             TextField(
               controller: _locationController,
               decoration: InputDecoration(
-                hintText: t.locationHint,
+                hintText: _selectedLocation == otherLocation
+                    ? t.locationHint
+                    : t.locationNoteHint,
                 filled: true,
                 fillColor: Colors.white,
                 border: OutlineInputBorder(
@@ -316,6 +415,28 @@ class _CreatePostScreenState extends State<CreatePostScreen> {
                 ),
               ),
             ),
+            if (!_selectedLocation.hasCoordinates) ...[
+              SizedBox(height: 10),
+              OutlinedButton.icon(
+                onPressed: _gettingLocation ? null : _useCurrentLocation,
+                icon: _gettingLocation
+                    ? SizedBox(
+                        width: 16,
+                        height: 16,
+                        child: CircularProgressIndicator(strokeWidth: 2),
+                      )
+                    : Icon(_gpsLat == null
+                        ? Icons.my_location
+                        : Icons.check_circle_outline),
+                label: Text(
+                    _gpsLat == null ? t.useMyLocation : t.locationPinned),
+              ),
+              SizedBox(height: 4),
+              Text(
+                t.gpsPrivacyNote,
+                style: TextStyle(fontSize: 12, color: Colors.grey[600]),
+              ),
+            ],
             SizedBox(height: 20),
 
             Text(t.labelExpiry, style: TextStyle(fontWeight: FontWeight.bold)),

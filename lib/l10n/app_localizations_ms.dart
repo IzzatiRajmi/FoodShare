@@ -48,6 +48,36 @@ class AppLocalizationsMs extends AppLocalizations {
   String get locationHint => 'cth. Berhampiran Dewan Kuliah, Blok A';
 
   @override
+  String get pickupLocation => 'Lokasi pengambilan';
+
+  @override
+  String get locationOther => 'Lain-lain (taip di bawah)';
+
+  @override
+  String get locationNoteHint => 'Butiran tambahan (pilihan), cth. di sebelah papan kenyataan';
+
+  @override
+  String get openInMaps => 'Buka dalam Peta';
+
+  @override
+  String get useMyLocation => 'Guna lokasi semasa saya';
+
+  @override
+  String get locationPinned => 'Lokasi telah ditanda (tekan untuk kemas kini)';
+
+  @override
+  String get gpsPrivacyNote => 'Guna ini hanya jika anda berada di tempat pengambilan. Orang lain akan nampak pin ini.';
+
+  @override
+  String get errLocationOff => 'Sila hidupkan lokasi (GPS) pada telefon anda.';
+
+  @override
+  String get errLocationDenied => 'Kebenaran lokasi ditolak. Anda boleh taip nama tempat sebaliknya.';
+
+  @override
+  String get errLocationFailed => 'Tidak dapat mendapatkan lokasi anda. Sila cuba lagi atau taip nama tempat.';
+
+  @override
   String get labelExpiry => 'Tamat dalam';
 
   @override

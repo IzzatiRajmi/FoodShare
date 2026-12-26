@@ -13,6 +13,8 @@ class Post {
   final int reportCount;
   final double price;
   final bool isHidden;
+  final double? latitude;
+  final double? longitude;
 
   Post({
     required this.id,
@@ -27,7 +29,11 @@ class Post {
     required this.reportCount,
     required this.price,
     required this.isHidden,
+    this.latitude,
+    this.longitude,
   });
+
+  bool get hasCoordinates => latitude != null && longitude != null;
 
   //True if expiry time has already passed
   bool get isExpired => expiryTime.toDate().isBefore(DateTime.now());
@@ -66,6 +72,8 @@ class Post {
       reportCount: data['reportCount'] ?? 0,
       price: (data['price']??0).toDouble(), // mean if the doest exist use 0 
       isHidden: data['isHidden'] ?? false,
+      latitude: (data['latitude'] as num?)?.toDouble(),
+      longitude: (data['longitude'] as num?)?.toDouble(),
     );
   }
 }

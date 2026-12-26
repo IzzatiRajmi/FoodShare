@@ -173,6 +173,66 @@ abstract class AppLocalizations {
   /// **'e.g. Near Dewan Kuliah, Block A'**
   String get locationHint;
 
+  /// No description provided for @pickupLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup location'**
+  String get pickupLocation;
+
+  /// No description provided for @locationOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other (type it below)'**
+  String get locationOther;
+
+  /// No description provided for @locationNoteHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Extra details (optional), e.g. beside the notice board'**
+  String get locationNoteHint;
+
+  /// No description provided for @openInMaps.
+  ///
+  /// In en, this message translates to:
+  /// **'Open in Maps'**
+  String get openInMaps;
+
+  /// No description provided for @useMyLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Use my current location'**
+  String get useMyLocation;
+
+  /// No description provided for @locationPinned.
+  ///
+  /// In en, this message translates to:
+  /// **'Location pinned (tap to update)'**
+  String get locationPinned;
+
+  /// No description provided for @gpsPrivacyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Only use this if you are at the pickup spot. Others will see this pin.'**
+  String get gpsPrivacyNote;
+
+  /// No description provided for @errLocationOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Please turn on location (GPS) on your phone.'**
+  String get errLocationOff;
+
+  /// No description provided for @errLocationDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Location permission was denied. You can type the place instead.'**
+  String get errLocationDenied;
+
+  /// No description provided for @errLocationFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not get your location. Please try again or type the place.'**
+  String get errLocationFailed;
+
   /// No description provided for @labelExpiry.
   ///
   /// In en, this message translates to:

@@ -48,6 +48,36 @@ class AppLocalizationsEn extends AppLocalizations {
   String get locationHint => 'e.g. Near Dewan Kuliah, Block A';
 
   @override
+  String get pickupLocation => 'Pickup location';
+
+  @override
+  String get locationOther => 'Other (type it below)';
+
+  @override
+  String get locationNoteHint => 'Extra details (optional), e.g. beside the notice board';
+
+  @override
+  String get openInMaps => 'Open in Maps';
+
+  @override
+  String get useMyLocation => 'Use my current location';
+
+  @override
+  String get locationPinned => 'Location pinned (tap to update)';
+
+  @override
+  String get gpsPrivacyNote => 'Only use this if you are at the pickup spot. Others will see this pin.';
+
+  @override
+  String get errLocationOff => 'Please turn on location (GPS) on your phone.';
+
+  @override
+  String get errLocationDenied => 'Location permission was denied. You can type the place instead.';
+
+  @override
+  String get errLocationFailed => 'Could not get your location. Please try again or type the place.';
+
+  @override
   String get labelExpiry => 'Expires in';
 
   @override
